@@ -1,4 +1,4 @@
-# Install OMPL Python bindings on macOS
+## macOS
 
 The [binary distributions](https://ompl.kavrakilab.org/installation.html) for the
 [Open Motion Planning Library](https://ompl.kavrakilab.org/index.html) on macOS do not include the
